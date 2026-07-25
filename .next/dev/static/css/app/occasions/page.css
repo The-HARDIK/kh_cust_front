@@ -1,0 +1,332 @@
+/*!**********************************************************************************************************************************************************************************************************************************************************************************!*\
+  !*** css ./node_modules/next/dist/build/webpack/loaders/css-loader/src/index.js??ruleSet[1].rules[15].oneOf[5].use[2]!./node_modules/next/dist/build/webpack/loaders/postcss-loader/src/index.js??ruleSet[1].rules[15].oneOf[5].use[3]!./src/components/ContactModal.module.css ***!
+  \**********************************************************************************************************************************************************************************************************************************************************************************/
+.ContactModal_overlay__1FepH {
+  position: fixed;
+  inset: 0;
+  background-color: rgba(13, 9, 5, 0.85);
+  -webkit-backdrop-filter: blur(8px);
+          backdrop-filter: blur(8px);
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+}
+
+.ContactModal_modal__9ik_W {
+  background: #140e0a;
+  border: 1px solid var(--color-gold);
+  border-radius: 8px;
+  width: 100%;
+  max-width: 480px;
+  padding: 32px;
+  position: relative;
+  box-shadow: 0 24px 48px rgba(0, 0, 0, 0.6);
+  text-align: center;
+  color: var(--color-text-warm);
+}
+
+.ContactModal_closeButton__wyByh {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  background: transparent;
+  border: none;
+  font-size: 1.5rem;
+  color: var(--color-text-muted);
+  transition: color 0.2s ease;
+  padding: 4px;
+  line-height: 1;
+}
+
+.ContactModal_closeButton__wyByh:hover {
+  color: var(--color-gold-light);
+}
+
+.ContactModal_title__eIvSv {
+  font-family: var(--font-display);
+  font-size: 1.8rem;
+  font-weight: 400;
+  color: var(--color-gold);
+  margin-bottom: 8px;
+  letter-spacing: 0.02em;
+}
+
+.ContactModal_productName__u407W {
+  font-style: italic;
+  color: var(--color-text-warm);
+  display: block;
+  margin-top: 4px;
+  font-size: 1.5rem;
+}
+
+.ContactModal_subtitle__uJ4IE {
+  font-family: var(--font-body);
+  font-size: 0.9rem;
+  color: var(--color-text-muted);
+  margin-bottom: 24px;
+  line-height: 1.5;
+}
+
+.ContactModal_optionsList__tkRWh {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.ContactModal_btnOption__S4OKv {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  width: 100%;
+  padding: 14px;
+  border-radius: 4px;
+  font-family: var(--font-body);
+  font-size: 0.85rem;
+  font-weight: 400;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  transition: all 0.3s ease;
+  cursor: pointer;
+  text-decoration: none;
+}
+
+.ContactModal_btnWhatsApp__U8WXW {
+  background-color: #25d366;
+  color: #ffffff;
+  border: none;
+}
+
+.ContactModal_btnWhatsApp__U8WXW:hover {
+  background-color: #20ba5a;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(37, 211, 102, 0.2);
+}
+
+.ContactModal_btnForm__WQsK4 {
+  background-color: transparent;
+  color: var(--color-gold);
+  border: 1px solid var(--color-gold);
+}
+
+.ContactModal_btnForm__WQsK4:hover {
+  background-color: rgba(201, 162, 39, 0.08);
+  color: var(--color-gold-light);
+  border-color: var(--color-gold-light);
+  transform: translateY(-2px);
+}
+
+.ContactModal_btnCall__TD5QG {
+  background-color: transparent;
+  color: var(--color-text-warm);
+  border: 1px solid rgba(250, 243, 226, 0.3);
+}
+
+.ContactModal_btnCall__TD5QG:hover {
+  background-color: rgba(250, 243, 226, 0.05);
+  border-color: var(--color-text-warm);
+  transform: translateY(-2px);
+}
+
+/*!**********************************************************************************************************************************************************************************************************************************************************************************!*\
+  !*** css ./node_modules/next/dist/build/webpack/loaders/css-loader/src/index.js??ruleSet[1].rules[15].oneOf[5].use[2]!./node_modules/next/dist/build/webpack/loaders/postcss-loader/src/index.js??ruleSet[1].rules[15].oneOf[5].use[3]!./src/app/occasions/occasions.module.css ***!
+  \**********************************************************************************************************************************************************************************************************************************************************************************/
+.occasions_container__ZbmAq {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 60px 24px 100px;
+}
+
+.occasions_headerSection__hem0X {
+  text-align: center;
+  margin-bottom: 48px;
+}
+
+.occasions_title__JX2z2 {
+  font-family: var(--font-display);
+  font-size: clamp(2.5rem, 5vw, 3.5rem);
+  font-weight: 300;
+  color: var(--color-text-warm);
+  margin-bottom: 12px;
+}
+
+.occasions_title__JX2z2 em {
+  font-style: italic;
+  color: var(--color-gold-light);
+}
+
+.occasions_divider__9idqP {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  margin-bottom: 20px;
+}
+
+.occasions_dividerLine__YlPyU {
+  width: 40px;
+  height: 0.5px;
+  background: rgba(201, 162, 39, 0.45);
+}
+
+.occasions_dividerDot__VADmc {
+  width: 3px;
+  height: 3px;
+  border-radius: 50%;
+  background: var(--color-gold);
+}
+
+.occasions_subtitle__rwlz6 {
+  font-family: var(--font-body);
+  font-size: 0.95rem;
+  color: var(--color-text-muted);
+  max-width: 600px;
+  margin: 0 auto;
+  line-height: 1.6;
+}
+
+/* Occasion Section Card */
+.occasions_occSection__1YD2O {
+  background: rgba(20, 14, 10, 0.72);
+  -webkit-backdrop-filter: blur(8px);
+          backdrop-filter: blur(8px);
+  border: 1px solid rgba(201, 162, 39, 0.12);
+  border-radius: 4px;
+  padding: 48px;
+  margin-bottom: 56px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.25);
+}
+
+.occasions_occHeader__V31je {
+  margin-bottom: 32px;
+  border-bottom: 1px solid rgba(201, 162, 39, 0.15);
+  padding-bottom: 20px;
+}
+
+.occasions_occTitle__9QvNV {
+  font-family: var(--font-display);
+  font-size: 1.8rem;
+  color: var(--color-gold);
+  font-weight: 400;
+  margin-bottom: 8px;
+  letter-spacing: 0.02em;
+}
+
+.occasions_occDesc__tQ4Y1 {
+  font-family: var(--font-body);
+  font-size: 0.92rem;
+  color: var(--color-text-muted);
+  line-height: 1.6;
+}
+
+/* Product Cards Row */
+.occasions_productGrid__Sr3h1 {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 24px;
+}
+
+.occasions_productCard__xjXGo {
+  background: rgba(13, 9, 5, 0.65);
+  -webkit-backdrop-filter: blur(4px);
+          backdrop-filter: blur(4px);
+  border: 1px solid rgba(201, 162, 39, 0.1);
+  border-radius: 4px;
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  transition: all 0.3s ease;
+}
+
+.occasions_productCard__xjXGo:hover {
+  border-color: var(--color-gold);
+  transform: translateY(-2px);
+}
+
+.occasions_prodTitle__vBF8W {
+  font-family: var(--font-display);
+  font-size: 1.25rem;
+  color: var(--color-text-warm);
+  margin-bottom: 8px;
+  font-weight: 500;
+}
+
+.occasions_prodDesc__AtBBR {
+  font-family: var(--font-body);
+  font-size: 0.85rem;
+  color: var(--color-text-muted);
+  line-height: 1.5;
+  margin-bottom: 16px;
+  flex-grow: 1;
+}
+
+.occasions_prodMeta__MP1SW {
+  font-family: var(--font-body);
+  font-size: 0.8rem;
+  color: var(--color-gold-light);
+  margin-bottom: 16px;
+}
+
+.occasions_priceRow__VbZSn {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-top: 1px solid rgba(201, 162, 39, 0.08);
+  padding-top: 14px;
+}
+
+.occasions_price__pKYdc {
+  font-family: var(--font-body);
+  font-size: 0.9rem;
+  color: var(--color-text-warm);
+}
+
+.occasions_ctaBtn__dASZD {
+  font-family: var(--font-body);
+  font-size: 0.68rem;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: #0d0905;
+  background-color: var(--color-gold);
+  border: none;
+  padding: 8px 16px;
+  border-radius: 2px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.occasions_ctaBtn__dASZD:hover {
+  background-color: var(--color-gold-light);
+}
+
+.occasions_showMoreBtn__uBnrB {
+  font-family: var(--font-body);
+  font-size: 0.72rem;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: var(--color-gold);
+  border: 1px solid rgba(201, 162, 39, 0.4);
+  padding: 10px 24px;
+  border-radius: 2px;
+  transition: all 0.3s ease;
+  text-decoration: none;
+  background: transparent;
+  display: inline-block;
+  cursor: pointer;
+}
+
+.occasions_showMoreBtn__uBnrB:hover {
+  background-color: var(--color-gold);
+  color: #0d0905;
+  border-color: var(--color-gold);
+}
+
+@media (max-width: 768px) {
+  .occasions_occSection__1YD2O {
+    padding: 24px;
+  }
+}
+

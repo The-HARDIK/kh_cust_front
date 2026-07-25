@@ -1,0 +1,294 @@
+/*!****************************************************************************************************************************************************************************************************************************************************************************!*\
+  !*** css ./node_modules/next/dist/build/webpack/loaders/css-loader/src/index.js??ruleSet[1].rules[15].oneOf[5].use[2]!./node_modules/next/dist/build/webpack/loaders/postcss-loader/src/index.js??ruleSet[1].rules[15].oneOf[5].use[3]!./src/app/custom/custom.module.css ***!
+  \****************************************************************************************************************************************************************************************************************************************************************************/
+.custom_container__dETJh {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 60px 24px 100px;
+}
+
+.custom_headerSection__nnoXE {
+  text-align: center;
+  margin-bottom: 56px;
+}
+
+.custom_title__eAxDE {
+  font-family: var(--font-display);
+  font-size: clamp(2.5rem, 5vw, 3.5rem);
+  font-weight: 300;
+  color: var(--color-text-warm);
+  margin-bottom: 12px;
+}
+
+.custom_title__eAxDE em {
+  font-style: italic;
+  color: var(--color-gold-light);
+}
+
+.custom_divider__3quAE {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  margin-bottom: 20px;
+}
+
+.custom_dividerLine__zhu1W {
+  width: 40px;
+  height: 0.5px;
+  background: rgba(201, 162, 39, 0.45);
+}
+
+.custom_dividerDot__PixMM {
+  width: 3px;
+  height: 3px;
+  border-radius: 50%;
+  background: var(--color-gold);
+}
+
+.custom_subtitle__vGjsr {
+  font-family: var(--font-body);
+  font-size: 0.95rem;
+  color: var(--color-text-muted);
+  max-width: 600px;
+  margin: 0 auto;
+  line-height: 1.6;
+}
+
+/* Steps Process */
+.custom_processGrid__wYpV2 {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 32px;
+  margin-bottom: 80px;
+}
+
+.custom_processCard__8ADzV {
+  text-align: center;
+  background: rgba(20, 14, 10, 0.65);
+  -webkit-backdrop-filter: blur(6px);
+          backdrop-filter: blur(6px);
+  border: 1px solid rgba(201, 162, 39, 0.1);
+  padding: 32px 24px;
+  border-radius: 4px;
+  position: relative;
+}
+
+.custom_stepNum__KBsJy {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  font-family: var(--font-display);
+  font-size: 1.5rem;
+  color: rgba(201, 162, 39, 0.2);
+  font-weight: 600;
+}
+
+.custom_stepIcon___KFJ1 {
+  font-size: 2.2rem;
+  margin-bottom: 16px;
+  display: inline-block;
+}
+
+.custom_stepTitle__C89rL {
+  font-family: var(--font-display);
+  font-size: 1.25rem;
+  color: var(--color-gold-light);
+  margin-bottom: 8px;
+  font-weight: 500;
+}
+
+.custom_stepText__TEApA {
+  font-family: var(--font-body);
+  font-size: 0.85rem;
+  color: var(--color-text-muted);
+  line-height: 1.5;
+}
+
+/* Columns layout */
+.custom_columns__gJYFs {
+  display: grid;
+  grid-template-columns: 1.3fr 1fr;
+  gap: 64px;
+  align-items: start;
+}
+
+/* Form Card */
+.custom_formCard__TFErU {
+  background: rgba(20, 14, 10, 0.75);
+  -webkit-backdrop-filter: blur(10px);
+          backdrop-filter: blur(10px);
+  border: 1px solid rgba(201, 162, 39, 0.15);
+  border-radius: 4px;
+  padding: 40px;
+  box-shadow: 0 12px 36px rgba(0, 0, 0, 0.3);
+}
+
+.custom_formGroup__oLUNs {
+  margin-bottom: 24px;
+}
+
+.custom_row__iaEAz {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+.custom_label__gv94_ {
+  display: block;
+  font-family: var(--font-body);
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  color: var(--color-gold-light);
+  margin-bottom: 8px;
+}
+
+.custom_input__wriDa, .custom_textarea__vHrdT, .custom_select__nNm1e {
+  width: 100%;
+  padding: 12px 16px;
+  background: #0d0905;
+  border: 1px solid rgba(201, 162, 39, 0.25);
+  border-radius: 4px;
+  color: var(--color-text-warm);
+  font-family: var(--font-body);
+  font-size: 0.9rem;
+  transition: all 0.3s ease;
+}
+
+.custom_input__wriDa:focus, .custom_textarea__vHrdT:focus, .custom_select__nNm1e:focus {
+  outline: none;
+  border-color: var(--color-gold);
+  box-shadow: 0 0 8px rgba(201, 162, 39, 0.15);
+}
+
+.custom_submitBtn__hbc9g {
+  font-family: var(--font-body);
+  font-size: 0.72rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: #0d0905;
+  background-color: var(--color-gold);
+  border: none;
+  padding: 14px 28px;
+  border-radius: 2px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+}
+
+.custom_submitBtn__hbc9g:hover {
+  background-color: var(--color-gold-light);
+  transform: translateY(-2px);
+}
+
+.custom_whatsappSubmit___EuqD {
+  background-color: #25d366;
+  color: white;
+}
+
+.custom_whatsappSubmit___EuqD:hover {
+  background-color: #20ba5a;
+}
+
+.custom_successBox__8EHVj {
+  text-align: center;
+  padding: 20px 0;
+}
+
+.custom_successHeading__jc8La {
+  font-family: var(--font-display);
+  font-size: 1.8rem;
+  color: #25d366;
+  margin-bottom: 12px;
+}
+
+.custom_successText__G4jOH {
+  font-family: var(--font-body);
+  font-size: 0.9rem;
+  color: var(--color-text-warm);
+  line-height: 1.6;
+  margin-bottom: 24px;
+}
+
+/* Portfolio side */
+.custom_portfolioTitle__APwGt {
+  font-family: var(--font-display);
+  font-size: 1.6rem;
+  color: var(--color-gold);
+  margin-bottom: 24px;
+}
+
+.custom_portfolioList__fQZ5N {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.custom_portfolioCard__KrzCt {
+  background: rgba(20, 14, 10, 0.65);
+  -webkit-backdrop-filter: blur(6px);
+          backdrop-filter: blur(6px);
+  border: 1px solid rgba(201, 162, 39, 0.1);
+  border-radius: 4px;
+  padding: 20px;
+  display: flex;
+  gap: 16px;
+  align-items: center;
+}
+
+.custom_portIcon__ODcJc {
+  font-size: 2.2rem;
+  background: rgba(201, 162, 39, 0.05);
+  border-radius: 50%;
+  width: 60px;
+  height: 60px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid rgba(201, 162, 39, 0.15);
+  flex-shrink: 0;
+}
+
+.custom_portContent__5Lzy1 {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.custom_portTitle__esMOV {
+  font-family: var(--font-display);
+  font-size: 1.15rem;
+  color: var(--color-text-warm);
+  font-weight: 500;
+}
+
+.custom_portDesc__vhPM4 {
+  font-family: var(--font-body);
+  font-size: 0.82rem;
+  color: var(--color-text-muted);
+  line-height: 1.4;
+}
+
+@media (max-width: 991px) {
+  .custom_columns__gJYFs {
+    grid-template-columns: 1fr;
+    gap: 48px;
+  }
+}
+
+@media (max-width: 576px) {
+  .custom_row__iaEAz {
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+  .custom_formCard__TFErU {
+    padding: 24px;
+  }
+}
+

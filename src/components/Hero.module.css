@@ -1,0 +1,482 @@
+.hero {
+  position: relative;
+  width: 100%;
+  height: 100svh;
+  min-height: 600px;
+  overflow: hidden;
+  background: #0d0905;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.bgImage {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+}
+
+.bgPhoto {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 50% 14%;
+  transform: translate3d(0, -10px, 0) scale(1.02);
+  transform-origin: 50% 8%;
+  will-change: transform;
+  filter: brightness(0.48) saturate(1.12) contrast(1.03);
+}
+
+.warmOverlay {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  background: radial-gradient(
+    ellipse at 50% 82%,
+    rgba(169, 107, 34, 0.32) 0%,
+    rgba(88, 33, 10, 0.44) 46%,
+    rgba(12, 5, 2, 0.72) 100%
+  );
+}
+
+.vignette {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  background: radial-gradient(
+    ellipse at center,
+    rgba(0, 0, 0, 0) 26%,
+    rgba(4, 2, 0, 0.58) 72%,
+    rgba(4, 2, 0, 0.9) 100%
+  );
+}
+
+.toranBar {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 5px;
+  z-index: 20;
+  background: linear-gradient(
+    90deg,
+    #7a4f0d,
+    #c9a227,
+    #f0c840,
+    #c9a227,
+    #b07820,
+    #c9a227,
+    #f0c840,
+    #c9a227,
+    #7a4f0d
+  );
+}
+
+.toranSvg {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  width: 100%;
+  height: 80px;
+  z-index: 20;
+  pointer-events: none;
+}
+
+.nav {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 30;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 28px 56px;
+}
+
+.navLogo {
+  display: flex;
+  align-items: center;
+  text-decoration: none;
+  gap: 12px;
+}
+
+.navLogoFrame {
+  position: relative;
+  width: 48px;
+  height: 48px;
+  overflow: hidden;
+  filter: drop-shadow(0 4px 12px rgba(0, 0, 0, 0.35));
+}
+
+.navLogoImage {
+  object-fit: cover !important;
+  object-position: left center !important;
+}
+
+.navLogoText {
+  font-family: var(--font-display);
+  font-weight: 500;
+  font-size: 1.6rem;
+  color: #c9a227;
+  letter-spacing: 0.05em;
+  text-shadow: 0 4px 12px rgba(0, 0, 0, 0.35);
+}
+
+.navLinks {
+  display: flex;
+  gap: 36px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.navLinks a {
+  font-family: var(--font-body);
+  font-weight: 300;
+  font-size: 0.68rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: rgba(235, 210, 150, 0.65);
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.navLinks a:hover {
+  color: #e8c96e;
+}
+
+.navCta {
+  font-family: var(--font-body);
+  font-weight: 300;
+  font-size: 0.65rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: #c9a227;
+  background: transparent;
+  border: 0.5px solid rgba(201, 162, 39, 0.5);
+  padding: 9px 22px;
+  cursor: pointer;
+  border-radius: 2px;
+  transition: all 0.3s ease;
+}
+
+.navCta:hover {
+  border-color: #c9a227;
+  color: #f0c840;
+  background: rgba(201, 162, 39, 0.06);
+}
+
+.content {
+  position: relative;
+  z-index: 20;
+  text-align: center;
+  max-width: 680px;
+  padding: 0 24px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.heroBrand {
+  margin-bottom: 18px;
+}
+
+.heroBrandFrame {
+  position: relative;
+  display: block;
+  width: clamp(140px, 20vw, 188px);
+  aspect-ratio: 1 / 1;
+  filter: drop-shadow(0 18px 32px rgba(0, 0, 0, 0.32));
+}
+
+.heroBrandImage {
+  object-fit: contain;
+}
+
+.eyebrow {
+  font-family: var(--font-body);
+  font-weight: 300;
+  font-size: 0.62rem;
+  letter-spacing: 0.38em;
+  color: #c9a227;
+  text-transform: uppercase;
+  margin-bottom: 18px;
+}
+
+.mainHeading {
+  font-family: var(--font-display);
+  font-weight: 300;
+  font-size: clamp(2.6rem, 5.5vw, 4.2rem);
+  line-height: 1.08;
+  color: #faf3e2;
+  letter-spacing: 0.01em;
+  margin-bottom: 10px;
+}
+
+.mainHeading em {
+  font-style: italic;
+  color: #e8c96e;
+}
+
+.subHeading {
+  font-family: var(--font-display);
+  font-weight: 300;
+  font-style: italic;
+  font-size: clamp(1rem, 2vw, 1.45rem);
+  color: rgba(228, 195, 100, 0.7);
+  letter-spacing: 0.04em;
+  margin-bottom: 30px;
+}
+
+.divider {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 28px;
+}
+
+.dividerLine {
+  width: 55px;
+  height: 0.5px;
+  background: rgba(201, 162, 39, 0.45);
+}
+
+.dividerDot {
+  width: 4px;
+  height: 4px;
+  border-radius: 50%;
+  background: #c9a227;
+}
+
+.dividerDotSm {
+  width: 3px;
+  height: 3px;
+  border-radius: 50%;
+  background: rgba(201, 162, 39, 0.5);
+}
+
+.occasions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 38px;
+}
+
+.pill {
+  font-family: var(--font-body);
+  font-weight: 300;
+  font-size: 0.6rem;
+  letter-spacing: 0.22em;
+  color: rgba(235, 210, 145, 0.75);
+  text-transform: uppercase;
+  padding: 6px 16px;
+  border: 0.5px solid rgba(201, 162, 39, 0.3);
+  border-radius: 20px;
+  transition: all 0.35s ease;
+  cursor: default;
+}
+
+.pill:hover {
+  border-color: rgba(201, 162, 39, 0.8);
+  color: #e8c96e;
+  background: rgba(201, 162, 39, 0.07);
+}
+
+.ctaRow {
+  display: flex;
+  gap: 14px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.ctaPrimary {
+  font-family: var(--font-body);
+  font-weight: 400;
+  font-size: 0.65rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: #0d0905;
+  background: #c9a227;
+  border: none;
+  padding: 15px 36px;
+  cursor: pointer;
+  border-radius: 2px;
+  transition: all 0.3s ease;
+}
+
+.ctaPrimary:hover {
+  background: #e8c96e;
+  transform: translateY(-2px);
+}
+
+.ctaSecondary {
+  font-family: var(--font-body);
+  font-weight: 300;
+  font-size: 0.65rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: rgba(235, 210, 145, 0.85);
+  background: transparent;
+  border: 0.5px solid rgba(201, 162, 39, 0.45);
+  padding: 15px 36px;
+  cursor: pointer;
+  border-radius: 2px;
+  transition: all 0.3s ease;
+}
+
+.ctaSecondary:hover {
+  border-color: #c9a227;
+  color: #e8c96e;
+  transform: translateY(-2px);
+}
+
+.scrollHint {
+  position: absolute;
+  bottom: 34px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 20;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+}
+
+.scrollText {
+  font-family: var(--font-body);
+  font-weight: 300;
+  font-size: 0.55rem;
+  letter-spacing: 0.35em;
+  color: rgba(201, 162, 39, 0.55);
+  text-transform: uppercase;
+}
+
+.scrollLine {
+  width: 1px;
+  height: 44px;
+  background: linear-gradient(to bottom, rgba(201, 162, 39, 0.55), transparent);
+}
+
+.curtainWrap {
+  position: absolute;
+  inset: 0;
+  z-index: 50;
+  pointer-events: none;
+  overflow: hidden;
+  transform-origin: 50% 0%;
+}
+
+.curtainFlow {
+  width: 100%;
+  height: 100%;
+  transform-origin: 50% 0%;
+  filter: drop-shadow(0 20px 40px rgba(0, 0, 0, 0.22));
+}
+
+.particles {
+  position: absolute;
+  inset: 0;
+  z-index: 5;
+  pointer-events: none;
+  overflow: hidden;
+}
+
+.particle {
+  position: absolute;
+  border-radius: 50%;
+  background: rgba(201, 162, 39, 0.65);
+}
+
+/* Mobile Hamburger & Responsive Navigation */
+.hamburger {
+  display: none;
+  background: transparent;
+  border: none;
+  flex-direction: column;
+  gap: 5px;
+  cursor: pointer;
+  z-index: 1000;
+  padding: 4px;
+}
+
+.hamburger span {
+  display: block;
+  width: 22px;
+  height: 2px;
+  background-color: var(--color-gold-light);
+  transition: all 0.3s ease;
+}
+
+.hamburgerActive .line1 {
+  transform: translateY(7px) rotate(45deg);
+}
+
+.hamburgerActive .line2 {
+  opacity: 0;
+}
+
+.hamburgerActive .line3 {
+  transform: translateY(-7px) rotate(-45deg);
+}
+
+@media (max-width: 1024px) {
+  .nav {
+    padding: 20px 24px;
+  }
+
+  .navLogoText {
+    font-size: 1.3rem;
+  }
+
+  .navLinks {
+    display: none;
+  }
+
+  .navLinksActive {
+    display: flex !important;
+    position: fixed;
+    top: 0;
+    right: 0;
+    width: 280px;
+    height: 100vh;
+    background: #0d0905;
+    border-left: 1px solid rgba(201, 162, 39, 0.15);
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 100px 40px;
+    gap: 24px;
+    z-index: 900;
+    box-shadow: -10px 0 30px rgba(0, 0, 0, 0.5);
+  }
+
+  .navLinksActive li {
+    width: 100%;
+  }
+
+  .navLinksActive a {
+    font-size: 0.85rem !important;
+    display: block;
+    width: 100%;
+  }
+
+  .nav > .navCta {
+    display: none;
+  }
+
+  .hamburger {
+    display: flex;
+  }
+
+  .mainHeading {
+    font-size: clamp(2.2rem, 8vw, 3rem);
+  }
+
+  .heroBrandFrame {
+    width: min(42vw, 164px);
+  }
+}
+

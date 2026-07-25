@@ -1,0 +1,371 @@
+/*!**********************************************************************************************************************************************************************************************************************************************************************************!*\
+  !*** css ./node_modules/next/dist/build/webpack/loaders/css-loader/src/index.js??ruleSet[1].rules[15].oneOf[5].use[2]!./node_modules/next/dist/build/webpack/loaders/postcss-loader/src/index.js??ruleSet[1].rules[15].oneOf[5].use[3]!./src/components/ContactModal.module.css ***!
+  \**********************************************************************************************************************************************************************************************************************************************************************************/
+.ContactModal_overlay__1FepH {
+  position: fixed;
+  inset: 0;
+  background-color: rgba(13, 9, 5, 0.85);
+  -webkit-backdrop-filter: blur(8px);
+          backdrop-filter: blur(8px);
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+}
+
+.ContactModal_modal__9ik_W {
+  background: #140e0a;
+  border: 1px solid var(--color-gold);
+  border-radius: 8px;
+  width: 100%;
+  max-width: 480px;
+  padding: 32px;
+  position: relative;
+  box-shadow: 0 24px 48px rgba(0, 0, 0, 0.6);
+  text-align: center;
+  color: var(--color-text-warm);
+}
+
+.ContactModal_closeButton__wyByh {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  background: transparent;
+  border: none;
+  font-size: 1.5rem;
+  color: var(--color-text-muted);
+  transition: color 0.2s ease;
+  padding: 4px;
+  line-height: 1;
+}
+
+.ContactModal_closeButton__wyByh:hover {
+  color: var(--color-gold-light);
+}
+
+.ContactModal_title__eIvSv {
+  font-family: var(--font-display);
+  font-size: 1.8rem;
+  font-weight: 400;
+  color: var(--color-gold);
+  margin-bottom: 8px;
+  letter-spacing: 0.02em;
+}
+
+.ContactModal_productName__u407W {
+  font-style: italic;
+  color: var(--color-text-warm);
+  display: block;
+  margin-top: 4px;
+  font-size: 1.5rem;
+}
+
+.ContactModal_subtitle__uJ4IE {
+  font-family: var(--font-body);
+  font-size: 0.9rem;
+  color: var(--color-text-muted);
+  margin-bottom: 24px;
+  line-height: 1.5;
+}
+
+.ContactModal_optionsList__tkRWh {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.ContactModal_btnOption__S4OKv {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  width: 100%;
+  padding: 14px;
+  border-radius: 4px;
+  font-family: var(--font-body);
+  font-size: 0.85rem;
+  font-weight: 400;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  transition: all 0.3s ease;
+  cursor: pointer;
+  text-decoration: none;
+}
+
+.ContactModal_btnWhatsApp__U8WXW {
+  background-color: #25d366;
+  color: #ffffff;
+  border: none;
+}
+
+.ContactModal_btnWhatsApp__U8WXW:hover {
+  background-color: #20ba5a;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(37, 211, 102, 0.2);
+}
+
+.ContactModal_btnForm__WQsK4 {
+  background-color: transparent;
+  color: var(--color-gold);
+  border: 1px solid var(--color-gold);
+}
+
+.ContactModal_btnForm__WQsK4:hover {
+  background-color: rgba(201, 162, 39, 0.08);
+  color: var(--color-gold-light);
+  border-color: var(--color-gold-light);
+  transform: translateY(-2px);
+}
+
+.ContactModal_btnCall__TD5QG {
+  background-color: transparent;
+  color: var(--color-text-warm);
+  border: 1px solid rgba(250, 243, 226, 0.3);
+}
+
+.ContactModal_btnCall__TD5QG:hover {
+  background-color: rgba(250, 243, 226, 0.05);
+  border-color: var(--color-text-warm);
+  transform: translateY(-2px);
+}
+
+/*!**************************************************************************************************************************************************************************************************************************************************************************************!*\
+  !*** css ./node_modules/next/dist/build/webpack/loaders/css-loader/src/index.js??ruleSet[1].rules[15].oneOf[5].use[2]!./node_modules/next/dist/build/webpack/loaders/postcss-loader/src/index.js??ruleSet[1].rules[15].oneOf[5].use[3]!./src/app/collections/collections.module.css ***!
+  \**************************************************************************************************************************************************************************************************************************************************************************************/
+.collections_container__y7rE4 {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 60px 24px 100px;
+}
+
+.collections_headerSection__fv52F {
+  text-align: center;
+  margin-bottom: 48px;
+}
+
+.collections_title__ocSpK {
+  font-family: var(--font-display);
+  font-size: clamp(2.5rem, 5vw, 3.5rem);
+  font-weight: 300;
+  color: var(--color-text-warm);
+  margin-bottom: 12px;
+}
+
+.collections_title__ocSpK em {
+  font-style: italic;
+  color: var(--color-gold-light);
+}
+
+.collections_divider__qKbOA {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  margin-bottom: 20px;
+}
+
+.collections_dividerLine__seuWO {
+  width: 40px;
+  height: 0.5px;
+  background: rgba(201, 162, 39, 0.45);
+}
+
+.collections_dividerDot__eGsiX {
+  width: 3px;
+  height: 3px;
+  border-radius: 50%;
+  background: var(--color-gold);
+}
+
+.collections_subtitle__0F74o {
+  font-family: var(--font-body);
+  font-size: 0.95rem;
+  color: var(--color-text-muted);
+  max-width: 600px;
+  margin: 0 auto;
+  line-height: 1.6;
+}
+
+/* Category Anchors Navigation */
+.collections_anchorNav__2yFcs {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 64px;
+}
+
+.collections_anchorBtn__8YXDf {
+  font-family: var(--font-body);
+  font-size: 0.7rem;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: var(--color-text-warm);
+  border: 1px solid rgba(201, 162, 39, 0.3);
+  padding: 8px 18px;
+  border-radius: 2px;
+  transition: all 0.3s ease;
+  text-decoration: none;
+  background: transparent;
+  cursor: pointer;
+  outline: none;
+}
+
+.collections_anchorBtn__8YXDf:hover {
+  background: rgba(201, 162, 39, 0.08);
+  border-color: var(--color-gold);
+}
+
+.collections_anchorBtnActive__gQHiW {
+  background-color: var(--color-gold) !important;
+  color: #0d0905 !important;
+  border-color: var(--color-gold) !important;
+}
+
+/* Category Sections */
+.collections_catSection__lX5wm {
+  margin-bottom: 80px;
+  scroll-margin-top: 100px; /* Offset for sticky header */
+}
+
+.collections_catHeader__23RMZ {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 32px;
+  border-bottom: 1px dashed rgba(201, 162, 39, 0.2);
+  padding-bottom: 16px;
+}
+
+.collections_catIcon__O1xkn {
+  font-size: 2.2rem;
+}
+
+.collections_catTitle__BfkWJ {
+  font-family: var(--font-display);
+  font-size: 1.8rem;
+  color: var(--color-gold);
+  font-weight: 400;
+  letter-spacing: 0.02em;
+}
+
+/* Product Grid */
+.collections_grid__MzQYm {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+  gap: 32px;
+}
+
+.collections_productCard__8zo5E {
+  background: rgba(20, 14, 10, 0.72);
+  -webkit-backdrop-filter: blur(8px);
+          backdrop-filter: blur(8px);
+  border: 1px solid rgba(201, 162, 39, 0.1);
+  border-radius: 4px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  transition: all 0.3s ease;
+}
+
+.collections_productCard__8zo5E:hover {
+  border-color: rgba(201, 162, 39, 0.35);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.4);
+}
+
+.collections_visualCol__hQ0Jx {
+  background: radial-gradient(circle, rgba(30, 19, 12, 0.45) 0%, rgba(13, 9, 5, 0.45) 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  aspect-ratio: 16 / 10;
+  border-bottom: 1px solid rgba(201, 162, 39, 0.06);
+}
+
+.collections_visualIcon__RNxey {
+  font-size: 4rem;
+  opacity: 0.8;
+  filter: drop-shadow(0 8px 16px rgba(0,0,0,0.5));
+}
+
+.collections_cardInfo__DAaZ9 {
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+}
+
+.collections_prodTitle__D6Mn9 {
+  font-family: var(--font-display);
+  font-size: 1.4rem;
+  color: var(--color-text-warm);
+  margin-bottom: 10px;
+  font-weight: 500;
+}
+
+.collections_prodDesc__F4ckY {
+  font-family: var(--font-body);
+  font-size: 0.88rem;
+  color: var(--color-text-muted);
+  line-height: 1.5;
+  margin-bottom: 20px;
+  flex-grow: 1;
+}
+
+.collections_metaList__KUipi {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  border-top: 1px solid rgba(250, 243, 226, 0.05);
+  border-bottom: 1px solid rgba(250, 243, 226, 0.05);
+  padding: 14px 0;
+  margin-bottom: 20px;
+}
+
+.collections_metaItem__U6XY3 {
+  font-family: var(--font-body);
+  font-size: 0.82rem;
+  color: var(--color-text-muted);
+  line-height: 1.4;
+}
+
+.collections_metaItem__U6XY3 strong {
+  color: var(--color-gold-light);
+  font-weight: 400;
+}
+
+.collections_priceRow__1gx9Y {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: auto;
+}
+
+.collections_price__wFdA4 {
+  font-family: var(--font-body);
+  font-size: 0.95rem;
+  color: var(--color-text-warm);
+  font-weight: 500;
+}
+
+.collections_ctaBtn__D7RhS {
+  font-family: var(--font-body);
+  font-size: 0.68rem;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: #0d0905;
+  background-color: var(--color-gold);
+  border: none;
+  padding: 8px 18px;
+  border-radius: 2px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.collections_ctaBtn__D7RhS:hover {
+  background-color: var(--color-gold-light);
+  transform: translateY(-1px);
+}
+

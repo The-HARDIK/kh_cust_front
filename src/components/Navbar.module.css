@@ -1,0 +1,188 @@
+.header {
+  position: sticky;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 900;
+  background: rgba(13, 9, 5, 0.85);
+  backdrop-filter: blur(12px);
+  border-bottom: 1px solid rgba(201, 162, 39, 0.12);
+  padding: 16px 48px;
+  transition: all 0.3s ease;
+}
+
+.nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  max-width: 1400px;
+  margin: 0 auto;
+  width: 100%;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  text-decoration: none;
+}
+
+.logoFrame {
+  position: relative;
+  width: 40px;
+  height: 40px;
+}
+
+.logoImage {
+  object-fit: cover !important;
+  object-position: left center !important;
+}
+
+.logoText {
+  font-family: var(--font-display);
+  font-weight: 500;
+  font-size: 1.4rem;
+  color: var(--color-gold);
+  letter-spacing: 0.05em;
+}
+
+.menuList {
+  display: flex;
+  align-items: center;
+  gap: 28px;
+}
+
+.menuItem a {
+  font-family: var(--font-body);
+  font-weight: 300;
+  font-size: 0.72rem;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: var(--color-text-muted);
+  transition: color 0.3s ease;
+  position: relative;
+  padding: 6px 0;
+}
+
+.menuItem a:hover,
+.menuItemActive a {
+  color: var(--color-gold-light);
+}
+
+.menuItem a::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 0;
+  height: 1px;
+  background-color: var(--color-gold);
+  transition: width 0.3s ease;
+}
+
+.menuItem a:hover::after,
+.menuItemActive a::after {
+  width: 100%;
+}
+
+.navCta {
+  font-family: var(--font-body);
+  font-weight: 300;
+  font-size: 0.65rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--color-gold);
+  background: transparent;
+  border: 0.5px solid rgba(201, 162, 39, 0.5);
+  padding: 8px 18px;
+  border-radius: 2px;
+  transition: all 0.3s ease;
+  text-decoration: none;
+}
+
+.navCta:hover {
+  border-color: var(--color-gold);
+  color: var(--color-gold-bright);
+  background: rgba(201, 162, 39, 0.08);
+}
+
+/* Mobile Toggle & Menu */
+.hamburger {
+  display: none;
+  background: transparent;
+  border: none;
+  flex-direction: column;
+  gap: 5px;
+  cursor: pointer;
+  z-index: 1000;
+}
+
+.hamburger span {
+  display: block;
+  width: 22px;
+  height: 2px;
+  background-color: var(--color-gold-light);
+  transition: all 0.3s ease;
+}
+
+.hamburgerActive .line1 {
+  transform: translateY(7px) rotate(45deg);
+}
+
+.hamburgerActive .line2 {
+  opacity: 0;
+}
+
+.hamburgerActive .line3 {
+  transform: translateY(-7px) rotate(-45deg);
+}
+
+@media (max-width: 991px) {
+  .header {
+    padding: 14px 24px;
+  }
+
+  .menuList {
+    position: fixed;
+    top: 0;
+    right: -100%;
+    width: 280px;
+    height: 100vh;
+    background: #0d0905;
+    border-left: 1px solid rgba(201, 162, 39, 0.15);
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 100px 40px;
+    gap: 24px;
+    transition: right 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+  }
+
+  .menuListActive {
+    right: 0;
+  }
+
+  .menuList .menuItem {
+    width: 100%;
+  }
+
+  .menuList .menuItem a {
+    font-size: 0.85rem;
+    display: block;
+    width: 100%;
+  }
+
+  .hamburger {
+    display: flex;
+  }
+
+  .navCta {
+    display: none; /* inside hamburger or separate, let's render at bottom of mobile menu */
+  }
+
+  .mobileCta {
+    margin-top: 12px;
+    width: 100%;
+    text-align: center;
+    display: inline-block;
+  }
+}

@@ -1,0 +1,332 @@
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 60px 24px 100px;
+}
+
+.headerSection {
+  text-align: center;
+  margin-bottom: 48px;
+}
+
+.title {
+  font-family: var(--font-display);
+  font-size: clamp(2.5rem, 5vw, 3.5rem);
+  font-weight: 300;
+  color: var(--color-text-warm);
+  margin-bottom: 12px;
+}
+
+.title em {
+  font-style: italic;
+  color: var(--color-gold-light);
+}
+
+.divider {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  margin-bottom: 20px;
+}
+
+.dividerLine {
+  width: 40px;
+  height: 0.5px;
+  background: rgba(201, 162, 39, 0.45);
+}
+
+.dividerDot {
+  width: 3px;
+  height: 3px;
+  border-radius: 50%;
+  background: var(--color-gold);
+}
+
+.subtitle {
+  font-family: var(--font-body);
+  font-size: 0.95rem;
+  color: var(--color-text-muted);
+  max-width: 600px;
+  margin: 0 auto;
+  line-height: 1.6;
+}
+
+/* Filter tabs */
+.filters {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 48px;
+}
+
+.filterBtn {
+  font-family: var(--font-body);
+  font-size: 0.7rem;
+  font-weight: 400;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: var(--color-text-muted);
+  background: transparent;
+  border: 1px solid rgba(201, 162, 39, 0.2);
+  padding: 8px 20px;
+  border-radius: 20px;
+  transition: all 0.3s ease;
+}
+
+.filterBtn:hover {
+  border-color: var(--color-gold);
+  color: var(--color-gold-light);
+}
+
+.filterBtnActive {
+  border-color: var(--color-gold);
+  color: #0d0905;
+  background-color: var(--color-gold);
+}
+
+/* Gallery Grid - Pinterest Masonry Layout */
+.grid {
+  column-count: 4;
+  column-gap: 8px;
+  width: 100%;
+}
+
+@media (max-width: 1100px) {
+  .grid {
+    column-count: 3;
+  }
+}
+
+@media (max-width: 768px) {
+  .grid {
+    column-count: 2;
+  }
+}
+
+.galleryItem {
+  break-inside: avoid;
+  margin-bottom: 8px;
+  width: 100%;
+  position: relative;
+  background: rgba(20, 14, 10, 0.65);
+  backdrop-filter: blur(6px);
+  border: none;
+  border-radius: 4px;
+  overflow: hidden;
+  cursor: pointer;
+  transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1;
+}
+
+.galleryItem:hover {
+  transform: scale(1.025);
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.55);
+  z-index: 5;
+}
+
+/* Aspect Ratio Variations for Masonry Collage */
+.aspectSquare {
+  aspect-ratio: 1 / 1;
+}
+
+.aspectTall {
+  aspect-ratio: 3 / 4.5;
+}
+
+.aspectWide {
+  aspect-ratio: 4 / 3;
+}
+
+.itemIcon {
+  font-size: 4rem;
+  transition: transform 0.4s ease;
+}
+
+.galleryItem:hover .itemIcon {
+  transform: scale(1.1);
+}
+
+.overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top, rgba(13, 9, 5, 0.9) 0%, rgba(13, 9, 5, 0.2) 70%, transparent 100%);
+  opacity: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  padding: 20px;
+  transition: opacity 0.3s ease;
+  z-index: 2;
+}
+
+.galleryItem:hover .overlay {
+  opacity: 1;
+}
+
+.itemName {
+  font-family: var(--font-display);
+  font-size: 1.25rem;
+  color: var(--color-text-warm);
+  margin-bottom: 4px;
+}
+
+.itemCategory {
+  font-family: var(--font-body);
+  font-size: 0.65rem;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: var(--color-gold-light);
+}
+
+/* Lightbox Modal */
+.lightboxOverlay {
+  position: fixed;
+  inset: 0;
+  background-color: rgba(13, 9, 5, 0.95);
+  backdrop-filter: blur(10px);
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+}
+
+.lightbox {
+  background: rgba(20, 14, 10, 0.85);
+  backdrop-filter: blur(12px);
+  border: 1px solid var(--color-gold);
+  border-radius: 6px;
+  width: 100%;
+  max-width: 800px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  overflow: hidden;
+  position: relative;
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.7);
+}
+
+.closeBtn {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  background: transparent;
+  border: none;
+  font-size: 1.6rem;
+  color: var(--color-text-muted);
+  cursor: pointer;
+  z-index: 10;
+  transition: color 0.2s ease;
+}
+
+.closeBtn:hover {
+  color: var(--color-gold-light);
+}
+
+.lightboxVisual {
+  background: radial-gradient(circle, rgba(30, 19, 12, 0.45) 0%, rgba(13, 9, 5, 0.45) 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  aspect-ratio: 1 / 1;
+}
+
+.lightboxIcon {
+  font-size: 6rem;
+  filter: drop-shadow(0 12px 24px rgba(0,0,0,0.5));
+}
+
+.lightboxInfo {
+  padding: 40px 32px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.lightboxCategory {
+  font-family: var(--font-body);
+  font-size: 0.7rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--color-gold);
+  margin-bottom: 8px;
+}
+
+.lightboxTitle {
+  font-family: var(--font-display);
+  font-size: 1.8rem;
+  color: var(--color-text-warm);
+  margin-bottom: 16px;
+  font-weight: 400;
+}
+
+.lightboxDesc {
+  font-family: var(--font-body);
+  font-size: 0.88rem;
+  color: var(--color-text-muted);
+  line-height: 1.6;
+  margin-bottom: 24px;
+}
+
+.metaList {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-bottom: 32px;
+  border-top: 1px solid rgba(201, 162, 39, 0.1);
+  border-bottom: 1px solid rgba(201, 162, 39, 0.1);
+  padding: 16px 0;
+}
+
+.metaItem {
+  font-family: var(--font-body);
+  font-size: 0.85rem;
+  color: var(--color-text-warm);
+}
+
+.metaItem strong {
+  color: var(--color-gold-light);
+  font-weight: 500;
+}
+
+.ctaBtn {
+  font-family: var(--font-body);
+  font-size: 0.75rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: #0d0905;
+  background-color: var(--color-gold);
+  border: none;
+  padding: 14px 28px;
+  border-radius: 2px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  text-align: center;
+}
+
+.ctaBtn:hover {
+  background-color: var(--color-gold-light);
+  transform: translateY(-2px);
+}
+
+@media (max-width: 768px) {
+  .lightbox {
+    grid-template-columns: 1fr;
+    max-height: 90vh;
+    overflow-y: auto;
+  }
+
+  .lightboxVisual {
+    aspect-ratio: 16 / 9;
+    padding: 40px 0;
+  }
+
+  .lightboxInfo {
+    padding: 24px;
+  }
+}
